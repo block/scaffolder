@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'cashapp/activate-hermit@v01.1.2'
-        - 'charlesthomas/github-action-svu@v1.0.5+2.1.1'
+        - 'charlesthomas/github-action-svu@v1.2.2+3.4.4'
 dependencies:
     'actions/cache@v3':
         ref: 'v3'
@@ -25,8 +25,8 @@ dependencies:
         repo_id: 637819644
         uses:
             - 'actions/cache@v3'
-    'charlesthomas/github-action-svu@v1.0.5+2.1.1':
-        ref: 'v1.0.5+2.1.1'
-        commit: 'sha1-2d08a5cbc6a3528601feaa72a9b750c4d298957f'
+    'charlesthomas/github-action-svu@v1.2.2+3.4.4':
+        ref: 'v1.2.2+3.4.4'
+        commit: 'sha1-3d64133718009940c22959de2b61c754dec8d0cc'
         owner_id: 1727467
         repo_id: 766200609
