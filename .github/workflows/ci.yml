@@ -45,7 +45,7 @@ jobs:
         with:
           fetch-depth: 0
       - uses: cashapp/activate-hermit@v01.1.2
-      - uses: charlesthomas/github-action-svu@v1.0.5+2.1.1
+      - uses: charlesthomas/github-action-svu@v1.2.2+3.4.4
         id: svu
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
