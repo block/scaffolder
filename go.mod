@@ -8,7 +8,7 @@ require (
 	github.com/block/getit v0.1.0
 	github.com/dop251/goja v0.0.0-20260311135729-065cd970411c
 	github.com/iancoleman/strcase v0.3.0
-	golang.org/x/text v0.33.0
+	golang.org/x/text v0.39.0
 )
 
 require (
